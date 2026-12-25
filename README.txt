@@ -37,19 +37,30 @@ The design is implemented using combinational logic without a clock signal.
 
 ## 4. Validation Results
 
-The testbench was executed with 18 simulation checks.
+The testbench was executed with 18 simulation checks using Icarus Verilog.
 
-| Test cases | Expected result | Observed result |
-|---|---|---|
-| T01–T16 | As per practice data | All matched |
-| T17 | Unknown output (X) | X |
-| T18 | Unknown output (X) | X |
+### Validation Cases
 
-**Simulation Summary:**
+| Test case | Description | Expected | Observed | Result |
+|---|---|---|---|---|
+| T08 | Normal operation | 1 | 1 | PASS |
+| T09 | Reset asserted | 0 | 0 | PASS |
+| T17 | Unknown input (X) | X | X | PASS |
+| T18 | High-impedance input (Z) | X | X | PASS |
+
+### Overall Simulation Results
+
+- T01–T16: All 16 practice-data cases matched their expected outputs.
+- T17–T18: Both additional simulation checks passed.
 - Total checks passed: 18
 - Total checks failed: 0
 
-The simulation output and waveform screenshots are included in the Evidence folder.
+### Evidence
+
+The simulation console output and waveform screenshots are provided in the Evidence folder.
+
+The 16 rows from the supplied practice-data.csv were manually entered into the testbench. The CSV file was not directly imported by the simulator.
+
 
 ## 5. Assumptions
 
